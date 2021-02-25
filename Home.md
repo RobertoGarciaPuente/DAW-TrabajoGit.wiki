@@ -17,7 +17,7 @@ Comprueba que el usuario y la contraseña cumpla unas características.
 _Para a realización do proyecto empleo las siguientes herramientas:_
 
 * [Cliente git](https://git-scm.com/downloads) - Cliente de Git
-* [Visual Studio Code](https://maven.apache.org/) - IDE
+* [Visual Studio Code](https://code.visualstudio.com/) - IDE
 
 ## Autores ✒️
 * **Roberto García Puente** - [RobertoGarciaPuente](https://github.com/RobertoGarciaPuente)
