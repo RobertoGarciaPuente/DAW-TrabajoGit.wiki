@@ -23,7 +23,7 @@ _Para a realización do proyecto empleo las siguientes herrameintas:_
 * **Roberto García Puente** - [RobertoGarciaPuente](https://github.com/RobertoGarciaPuente)
 ## Wiki 📖
 
-Puedes encontrar mucho más de cómo utilizar este proyecto en nuestra [Wiki](https://github.com/__/wiki)
+Puedes encontrar mucho más de cómo utilizar este proyecto en nuestra [Wiki](https://github.com/RobertoGarciaPuente/DAW-TrabajoGit/wiki)
 
 ## Autores ✒️
 
