@@ -4,7 +4,7 @@ _El objetivo de esta practica era aprender a usar Git y Github como forma de tra
 
 ## Descripción del ejercicio 🚀
 El ejercicio realizado sirve para validar un formulario de logueo de usuario.
-Comprueba que el usuario y la contraseña cumpla unas caracteristicas.
+Comprueba que el usuario y la contraseña cumpla unas características.
 
 
 ### Pre-requisitos 📋
@@ -14,7 +14,7 @@ Comprueba que el usuario y la contraseña cumpla unas caracteristicas.
 
 ## Construido con 🛠️
 
-_Para a realización do proyecto empleo las siguientes herrameintas:_
+_Para a realización do proyecto empleo las siguientes herramientas:_
 
 * [Cliente git](https://git-scm.com/downloads) - Cliente de Git
 * [Visual Studio Code](https://maven.apache.org/) - IDE
@@ -27,7 +27,7 @@ Puedes encontrar mucho más de cómo utilizar este proyecto en nuestra [Wiki](ht
 
 ## Autores ✒️
 
-* **Roberto García Puente** - *____* - [RobertoGarciaPuente](https://github.com/RobertoGarciaPuente)
+* **Roberto García Puente** - [RobertoGarciaPuente](https://github.com/RobertoGarciaPuente)
 
 ## Licencia 📄
 
